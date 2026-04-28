@@ -1,0 +1,5 @@
+DB_NAME = "snake_db"
+DB_USER = "sarsenabilmansur"
+DB_PASSWORD = "1234"
+DB_HOST = "localhost"
+DB_PORT = "5432"
